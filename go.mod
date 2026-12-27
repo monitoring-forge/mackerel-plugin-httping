@@ -14,6 +14,6 @@ require (
 
 require (
 	github.com/monitoring-forge/flagrun v0.0.11
-	github.com/montanaflynn/stats v0.15.0
+	github.com/montanaflynn/stats v0.16.0
 	golang.org/x/sys v0.51.0 // indirect
 )
