@@ -1,5 +1,20 @@
 # Changelog
 
+## [v0.0.7](https://github.com/monitoring-forge/mackerel-plugin-httping/compare/v0.0.6...v0.0.7) - 2026-12-28
+
+- ci: bump Songmu/tagpr from 1.21.4 to 1.22.0 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/30
+- go: bump golang.org/x/sys from 0.49.0 to 0.50.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/31
+- ci: bump the dependencies group with 2 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/33
+- go: bump github.com/montanaflynn/stats from 0.14.0 to 0.15.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/34
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/35
+- go: bump golang.org/x/sys from 0.50.0 to 0.51.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/36
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/37
+- ci: bump Songmu/tagpr from 1.22.0 to 1.22.1 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/38
+- go: bump github.com/montanaflynn/stats from 0.15.0 to 0.16.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/39
+- ci: bump actions/create-github-app-token from 3.4.0 to 3.5.0 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/40
+- fix: support immutable releases by @kazeburo in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/41
+- ci: attest release archives by @kazeburo in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/42
+
 ## [v0.0.6](https://github.com/monitoring-forge/mackerel-plugin-httping/compare/v0.0.5...v0.0.6) - 2026-11-05
 
 - go: bump the dependencies group across 1 directory with 3 updates by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/16
