@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.8](https://github.com/monitoring-forge/mackerel-plugin-httping/compare/v0.0.7...v0.0.8) - 2026-12-29
+
+- go: bump github.com/montanaflynn/stats from 0.16.0 to 0.16.1 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/43
+
 ## [v0.0.7](https://github.com/monitoring-forge/mackerel-plugin-httping/compare/v0.0.6...v0.0.7) - 2026-12-28
 
 - ci: bump Songmu/tagpr from 1.21.4 to 1.22.0 in the tagpr group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/30
