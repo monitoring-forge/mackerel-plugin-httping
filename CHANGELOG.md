@@ -1,5 +1,9 @@
 # Changelog
 
+## [v0.0.9](https://github.com/monitoring-forge/mackerel-plugin-httping/compare/v0.0.8...v0.0.9) - 2027-01-02
+
+- Sync files with `monitoring-forge/github-common` by @monitoring-forge-files-sync-action[bot] in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/45
+
 ## [v0.0.8](https://github.com/monitoring-forge/mackerel-plugin-httping/compare/v0.0.7...v0.0.8) - 2026-12-29
 
 - go: bump github.com/montanaflynn/stats from 0.16.0 to 0.16.1 in the dependencies group by @dependabot[bot] in https://github.com/monitoring-forge/mackerel-plugin-httping/pull/43
